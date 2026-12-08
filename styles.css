@@ -424,6 +424,14 @@ h2 {
   align-items: flex-start;
   gap: 14px;
 }
+.proj__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+.arrow-link--demo { color: var(--accent); }
+.arrow-link--demo:hover { color: var(--paper); }
 
 .tags {
   display: flex;
@@ -482,6 +490,7 @@ h2 {
 .proj__copy h3 { font-size: clamp(2rem, 3.4vw, 3rem); }
 .proj__copy p { font-size: 15.5px; color: #c3bfb7; max-width: 38ch; }
 .proj__copy .arrow-link { margin-top: 4px; }
+.proj__copy .proj__actions { margin-top: 4px; }
 
 /* projects 03-04 */
 .proj-grid {
@@ -566,6 +575,7 @@ h2 {
 .proj--card h3 { font-size: clamp(1.5rem, 2.2vw, 1.9rem); }
 .proj--card p { font-size: 15px; color: #c3bfb7; }
 .proj--card .arrow-link { margin-top: auto; }
+.proj--card .proj__actions { margin-top: auto; }
 
 /* project 05 */
 .proj--row {
