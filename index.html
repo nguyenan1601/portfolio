@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nguyen Phu An · Frontend &amp; full-stack developer</title>
+<meta name="description" content="Nguyen Phu An is a frontend-leaning full-stack developer in Vietnam. WebGL terminals in Astro, streaming SPAs, Laravel storefronts and AI finance tools.">
+<meta name="theme-color" content="#0a0b0d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nguyen Phu An · Frontend &amp; full-stack developer">
+<meta property="og:description" content="WebGL port terminals, streaming catalogues, Laravel stores and AI finance tools. Built in Vietnam.">
+<meta property="og:url" content="https://nguyenan.fly.dev/">
+<meta property="og:image" content="https://nguyenan.fly.dev/assets/work/htit.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0b0d'/%3E%3Ctext x='7' y='24' font-family='monospace' font-size='20' font-weight='700' fill='%23e8562a'%3En%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#top" aria-label="Nguyen Phu An, back to top">
+      <span class="brand__mark" aria-hidden="true">npa</span>
+      <span class="brand__name">Nguyen Phu An</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#archive">Archive</a>
+    </nav>
+    <a class="btn btn--ghost nav__cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Portfolio · 2026 · Vietnam</p>
+        <h1><span>Nguyen</span><span>Phu An<span class="period">.</span></span></h1>
+        <p class="lede">Frontend-leaning full-stack developer at HTIT. I build 3D terminals, streaming catalogues and AI finance tools.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#work">See selected work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img src="assets/work/htit-hero-tall.webp" width="560" height="700" alt="WebGL rendering of the Lạch Huyện container terminal: gantry cranes over stacked containers and water." fetchpriority="high">
+        <figcaption>
+          <span>01 · HTIT terminal</span>
+          <span>Three.js / WebGL</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <dl class="specs">
+        <div><dt>Public repositories</dt><dd>18</dd></div>
+        <div><dt>Languages across them</dt><dd>07</dd></div>
+        <div><dt>Pages shipped for HTIT</dt><dd>142</dd></div>
+        <div><dt>Local time · GMT+7</dt><dd><time id="clock" datetime="">--:--</time></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="false">
+    <div class="ticker__track" id="ticker">
+      <ul class="ticker__list">
+        <li>TypeScript</li><li>Astro</li><li>Three.js</li><li>GSAP</li><li>Next.js</li><li>Laravel</li><li>PHP</li><li>Java</li><li>Python</li><li>Flutter</li><li>Node.js</li><li>Supabase</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Selected work</h2>
+        <span class="mono">05 / 18</span>
+      </div>
+
+      <article class="proj proj--wide reveal">
+        <a class="shot" href="https://github.com/nguyenan1601/website_htit_design" target="_blank" rel="noopener">
+          <img src="assets/work/htit.webp" width="1425" height="900" alt="Homepage of the HTIT port site: a WebGL harbour with cranes, a container ship and the headline Cảng Quốc tế TIL." loading="lazy">
+        </a>
+        <div class="proj__meta">
+          <div>
+            <span class="mono accent">01</span>
+            <h3>Cảng Quốc tế TIL</h3>
+          </div>
+          <p>A 142-page port website rebuilt as static Astro, with a WebGL harbour of Lạch Huyện, bilingual routing and a camera that follows your scroll.</p>
+          <div class="proj__links">
+            <ul class="tags"><li>Astro</li><li>Three.js</li><li>GSAP</li></ul>
+            <a class="arrow-link" href="https://github.com/nguyenan1601/website_htit_design" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj proj--split reveal">
+        <a class="shot shot--tall" href="https://github.com/nguyenan1601/phimflix" target="_blank" rel="noopener">
+          <img src="assets/work/phimflix.webp" width="1430" height="900" alt="PhimFlix streaming interface: dark hero with an anime series, filter bar and a grid of posters." loading="lazy">
+        </a>
+        <div class="proj__copy">
+          <span class="mono accent">02</span>
+          <h3>PhimFlix</h3>
+          <p>Zero-build streaming SPA with two catalogue APIs, automatic playback fallback and a 16:9 episode player for long series.</p>
+          <ul class="tags"><li>JavaScript</li><li>REST</li><li>Cloudflare</li></ul>
+          <a class="arrow-link" href="https://github.com/nguyenan1601/phimflix" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <div class="proj-grid">
+        <article class="proj proj--card reveal">
+          <div class="cover" aria-hidden="true">
+            <span class="cover__label">03 · Internal tool</span>
+            <span class="cover__glyph">R–H</span>
+            <span class="cover__note">LAN · pairing code</span>
+            <span class="cover__num">03</span>
+          </div>
+          <span class="mono accent">03</span>
+          <h3>Remote-HTIT</h3>
+          <p>Browser-based Android support inside a company LAN. The server finds its own address, devices pair with a 9-digit code, every session needs consent.</p>
+          <ul class="tags"><li>Node.js</li><li>Android</li><li>WebSocket</li></ul>
+          <a class="arrow-link" href="https://github.com/nguyenan1601/remote-htit" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="proj proj--card reveal">
+          <div class="cover" aria-hidden="true">
+            <span class="cover__label">04 · Side project</span>
+            <span class="cover__glyph">LF</span>
+            <span class="cover__note">NLP · ledger</span>
+            <span class="cover__num">04</span>
+          </div>
+          <span class="mono accent">04</span>
+          <h3>Levi Finance</h3>
+          <p>Next.js and Supabase ledger with an AI assistant that turns natural language into transactions, then explains your month.</p>
+          <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Supabase</li></ul>
+          <a class="arrow-link" href="https://github.com/nguyenan1601/finance-manager" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <article class="proj proj--row reveal">
+        <span class="mono accent">05</span>
+        <h3>PhoneXịn</h3>
+        <div>
+          <p>A Laravel storefront built for a software design course: promotions, cart, checkout, and an admin panel for stock and orders.</p>
+          <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li></ul>
+        </div>
+        <a class="arrow-link" href="https://github.com/nguyenan1601/laravel-phone-shop" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="stack" id="stack">
+    <div class="wrap stack__grid">
+      <div class="stack__intro reveal">
+        <h2>How I build</h2>
+        <p class="stack__line">Small stack, sharp edges.</p>
+        <p class="muted">I start from the browser. Static output, progressive enhancement, and the fewest dependencies that still let the work feel alive.</p>
+      </div>
+      <dl class="stack__list reveal">
+        <div><dt>Frontend</dt><dd>TypeScript, React, Next.js, Astro, PHP Blade, Flutter</dd></div>
+        <div><dt>Motion &amp; 3D</dt><dd>Three.js, GSAP ScrollTrigger, Lenis, CSS animation</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Laravel, Supabase, MySQL, REST</dd></div>
+        <div><dt>Quality</dt><dd>JUnit, pytest, Playwright, boundary-value test design</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about__grid">
+      <figure class="about__portrait reveal">
+        <img src="assets/avatar.png" width="320" height="320" alt="Portrait of Nguyen Phu An" loading="lazy">
+        <figcaption>An, 2026</figcaption>
+      </figure>
+      <div class="about__body">
+        <h2 class="reveal">Hi, I'm An.</h2>
+        <p class="reveal">I'm a developer in Vietnam, studying software engineering and building for HTIT, the deep-water container terminal at Lạch Huyện. That project took a corporate site of 142 pages, rebuilt it as static Astro, and gave it a WebGL harbour you can scroll through.</p>
+        <p class="reveal">The rest of my work starts from the same instinct: build the thing I keep looking for. A film app that survives a dead catalogue API. A finance assistant that understands <em>cà phê 50k</em>. A remote-support stack that lives on a LAN, not a cloud.</p>
+        <p class="reveal">I like interfaces with weight: type with a spine, motion with a reason, and pages that still load fast on a 4G phone.</p>
+        <dl class="facts reveal">
+          <div><dt>Based</dt><dd>Vietnam · GMT+7</dd></div>
+          <div><dt>Studying</dt><dd>Software engineering</dd></div>
+          <div><dt>Building</dt><dd>HTIT + side projects</dd></div>
+          <div><dt>Languages</dt><dd>Vietnamese, English</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="archive" id="archive">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Archive</h2>
+        <span class="mono">06 more, mostly coursework</span>
+      </div>
+      <div class="archive__grid">
+        <ul>
+          <li><a href="https://github.com/nguyenan1601/spotify-clone" target="_blank" rel="noopener"><span>Spotify clone</span><span class="mono">JS interface study · 2025</span><span class="arw" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/nguyenan1601/2025_LTTBDD_N04_Nhom_PhuAn_TruongAn" target="_blank" rel="noopener"><span>Flutter To-Do</span><span class="mono">Dart, auth + calendar · 2025</span><span class="arw" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/nguyenan1601/nhom3_de31_qlhsthpt" target="_blank" rel="noopener"><span>Student manager</span><span class="mono">Java, CRUD desktop · 2024</span><span class="arw" aria-hidden="true">↗</span></a></li>
+        </ul>
+        <ul>
+          <li><a href="https://github.com/nguyenan1601/week4_NguyenPhuAn_22010196" target="_blank" rel="noopener"><span>White-box lab</span><span class="mono">Java, JUnit, full coverage · 2026</span><span class="arw" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/nguyenan1601/week3_NguyenPhuAn_22010196" target="_blank" rel="noopener"><span>Black-box lab</span><span class="mono">Python, pytest, test design · 2026</span><span class="arw" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/nguyenan1601/openmouse-add-VGN-F2-MASTER-PLUS" target="_blank" rel="noopener"><span>OpenMouse</span><span class="mono">TypeScript device UI · 2026</span><span class="arw" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2 class="reveal">Let's build<br>something real.</h2>
+      <p class="contact__note reveal">Open to freelance work and interesting problems. Email is the fastest way in.</p>
+      <div class="contact__actions reveal">
+        <a class="btn btn--solid btn--lg" href="mailto:nguyenanhp04@gmail.com">nguyenanhp04@gmail.com</a>
+        <button class="btn btn--ghost btn--lg" type="button" data-copy="nguyenanhp04@gmail.com" id="copy">
+          <span class="copy__label">Copy email</span>
+        </button>
+      </div>
+      <div class="contact__links reveal">
+        <a class="arrow-link" href="https://github.com/nguyenan1601" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a class="arrow-link" href="https://www.facebook.com/An16012004" target="_blank" rel="noopener">Facebook <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <footer class="footer">
+      <div class="wrap footer__in">
+        <span>© 2026 Nguyen Phu An</span>
+        <span class="mono">Hand-written HTML, CSS and a little JS</span>
+        <span class="mono">Local time <time id="clock-foot" datetime="">--:--</time> · <a class="arrow-link" href="#top">Top ↑</a></span>
+      </div>
+    </footer>
+  </section>
+</main>
+</body>
+</html>

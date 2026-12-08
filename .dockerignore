@@ -1,0 +1,4 @@
+_src
+.git
+node_modules
+*.png
